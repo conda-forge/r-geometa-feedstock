@@ -3,7 +3,7 @@
 
 package:
   name: r-geometa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 034ab5d7838a3fd7d1033184a86565bd40c8a42dd1f883670bdd37f37179a272
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
